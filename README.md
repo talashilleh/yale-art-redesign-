@@ -1,47 +1,158 @@
-# Yale School of Art: Website Redesign (Mobile)
 
-This project is a **redesign** of the Yale School of Art website (art.yale.edu) as a mobile experience, presented as a UI/UX case study.
+<div align="center">
 
-![Mockup](mockup.png)
+# Yale School of Art
+### Mobile Website Redesign — UI/UX Case Study
 
-## What’s inside
-- 18 mobile screens: home, programs, gallery, admissions, application flow and more
-- Menu overlay
-- Clickable prototype, starting from the Home screen
-- User flow and color palette
+<img src="./hero.png" width="100%" alt="Project Cover">
 
-## Highlights
-- A clear journey: discover, explore, then apply
-- Bottom navigation for quick access to the main sections
-- Application split into 3 short steps
-- Portfolio guide and common questions to help applicants
-- Consistent serif headings, buttons and cards
+A mobile-first redesign focused on improving navigation, academic exploration, and the student application experience.
 
-## Before and after
+**UI/UX Design • Mobile Design • Figma**
 
-| | [Current website](https://art.yale.edu/) | This concept |
-|---|---|---|
-| Home page | Introduces the school and its history, with an image slideshow | Leads straight to programs |
-| Programs | Four MFA programs linked in the intro text | Program screens with a simple card for each |
-| Main goal | General information about the school | A step-by-step path: discover, explore, apply |
+[View Figma Design](https://www.figma.com/design/tyvwJ6eTa7jmhHZAziKfBF/Untitled?node-id=0-1) · [Original Website](https://art.yale.edu/)
 
-## Colors
-![Color palette](design/colors.png)
+</div>
 
-## Screens
-<img src="screens/01-home.png" width="200" alt="01-home"> <img src="screens/02-the-school.png" width="200" alt="02-the-school"> <img src="screens/03-programs-01-02.png" width="200" alt="03-programs-01-02"> <img src="screens/04-programs-03-04.png" width="200" alt="04-programs-03-04"> <img src="screens/05-visual-communication.png" width="200" alt="05-visual-communication"> <img src="screens/06-curriculum.png" width="200" alt="06-curriculum"> <img src="screens/07-studio-practice.png" width="200" alt="07-studio-practice"> <img src="screens/08-gallery-featured.png" width="200" alt="08-gallery-featured"> <img src="screens/09-gallery-work-index.png" width="200" alt="09-gallery-work-index"> <img src="screens/10-admissions.png" width="200" alt="10-admissions"> <img src="screens/11-portfolio-guide.png" width="200" alt="11-portfolio-guide"> <img src="screens/12-questions.png" width="200" alt="12-questions"> <img src="screens/13-application-about-you.png" width="200" alt="13-application-about-you"> <img src="screens/14-application-your-practice.png" width="200" alt="14-application-your-practice"> <img src="screens/15-application-portfolio-review.png" width="200" alt="15-application-portfolio-review"> <img src="screens/16-what-s-on.png" width="200" alt="16-what-s-on"> <img src="screens/17-stay-connected.png" width="200" alt="17-stay-connected"> <img src="screens/18-application-received.png" width="200" alt="18-application-received"> <img src="screens/19-menu.png" width="200" alt="19-menu">
+---
 
-## Full home page
-[View the long mobile home page](web/mobile-home-long.png)
+## Project Overview
 
-## User flow
-![User flow](design/user-flow.png)
+This project reimagines the Yale School of Art website as a modern mobile experience, combining a distinctive editorial identity with intuitive navigation and a structured user journey.
 
-## Case study
-![Case study](design/case-study.png)
+<img src="./mockup.png" width="100%" alt="Mobile Mockup">
 
-## Tool
-Figma: [View the design file](https://www.figma.com/design/tyvwJ6eTa7jmhHZAziKfBF/Untitled?node-id=0-1)
+## Design Objectives
 
-## Note
-This is an unofficial concept project for learning purposes. It is not affiliated with Yale University.
+- Simplify navigation and information discovery.
+- Improve the mobile browsing experience.
+- Present academic programs clearly.
+- Guide prospective students through the application process.
+- Maintain a consistent visual identity.
+
+## Before & After
+
+| Original Website | Redesign Concept |
+|---|---|
+| Traditional website navigation | Simplified mobile navigation |
+| Programs presented through text links | Dedicated program cards |
+| General academic information | Structured student journey |
+| Admissions information | Guided three-step application |
+
+## User Flow
+
+The experience follows three main stages:
+
+**Discover → Explore → Apply**
+
+<img src="./user-flow.png" width="100%" alt="User Flow">
+
+## Visual Identity
+
+The visual direction combines editorial typography, a consistent color palette, and a structured interface inspired by the artistic identity of Yale School of Art.
+
+<img src="./colors.png" width="100%" alt="Color Palette">
+
+---
+
+## Mobile Screens
+
+The project includes **18 mobile screens and one menu overlay**.
+
+### 01 — Home & Academic Programs
+
+<p align="center">
+  <img src="./01-home.png" width="23%">
+  <img src="./02-the-school.png" width="23%">
+  <img src="./03-programs-01-02.png" width="23%">
+  <img src="./04-programs-03-04.png" width="23%">
+</p>
+
+### 02 — Academic Experience
+
+<p align="center">
+  <img src="./05-visual-communication.png" width="30%">
+  <img src="./06-curriculum.png" width="30%">
+  <img src="./07-studio-practice.png" width="30%">
+</p>
+
+### 03 — Gallery & Community
+
+<p align="center">
+  <img src="./08-gallery-featured.png" width="23%">
+  <img src="./09-gallery-work-index.png" width="23%">
+  <img src="./16-what-s-on.png" width="23%">
+  <img src="./17-stay-connected.png" width="23%">
+</p>
+
+### 04 — Admissions & Portfolio Guidance
+
+<p align="center">
+  <img src="./10-admissions.png" width="30%">
+  <img src="./11-portfolio-guide.png" width="30%">
+  <img src="./12-questions.png" width="30%">
+</p>
+
+### 05 — Application Experience
+
+<p align="center">
+  <img src="./13-application-about-you.png" width="23%">
+  <img src="./14-application-your-practice.png" width="23%">
+  <img src="./15-application-portfolio-review.png" width="23%">
+  <img src="./18-application-received.png" width="23%">
+</p>
+
+### 06 — Navigation Menu
+
+<p align="center">
+  <img src="./19-menu.png" width="30%">
+</p>
+
+---
+
+## Full Mobile Homepage
+
+<p align="center">
+  <a href="./mobile-home-long.png">
+    <img src="./mobile-home-long.png" width="40%" alt="Full Mobile Homepage">
+  </a>
+</p>
+
+<p align="center">
+  <a href="./mobile-home-long.png">View Full Resolution</a>
+</p>
+
+---
+
+## Design Case Study
+
+<img src="./case-study.png" width="100%" alt="UI/UX Case Study">
+
+## Design Deliverables
+
+- 18 mobile interface screens
+- Navigation menu overlay
+- Interactive Figma prototype
+- User flow diagram
+- Color palette
+- Full mobile homepage
+- UI/UX case study
+- Presentation mockup
+
+## Design Tool
+
+**Figma** — Interface design and interactive prototyping.
+
+[Explore the Complete Figma Project](https://www.figma.com/design/tyvwJ6eTa7jmhHZAziKfBF/Untitled?node-id=0-1)
+
+---
+
+<div align="center">
+
+### Yale School of Art — Redesign Concept
+
+An independent UI/UX design project created for educational and portfolio purposes.
+
+This project is not affiliated with Yale University.
+
+</div>
